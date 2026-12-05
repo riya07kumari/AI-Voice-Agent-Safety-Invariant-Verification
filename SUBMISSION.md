@@ -2,7 +2,7 @@ Submission Header: Problem 4 – AI Voice Agent Safety & Invariant Verification
 Candidate Name: Riya Kumari
 Institution & Roll Identifier: Vellore Institute of Technology Chennai | 23BLC1108
 GitHub Repository Link: https://github.com/riya07kumari/AI-Voice-Agent-Safety-Invariant-Verification
-Target Commit Hash: 97a757209571fd6b266c8f6c50700f48a75406f7
+Target Commit Hash: 335e4b0a6b242587fadbad44c3ed17bb5699028c
 
 1. Problem Definition
    Autonomous voice agents handling over 100,000 daily fintech calls (collections, wealth advisory, KYC services) operate within strict compliance boundaries, where rare edge-case slips trigger major regulatory violations. Without runtime controls, agents can violate RBI Fair Practices (threatening tones or off-hours calling), make prohibited SEBI "guaranteed return" claims, expose PII (PAN, Aadhaar, payment cards, OTPs), omit mandatory disclosures, or suffer ASR prompt-injection hijacks. Our target is an auditable, deterministic, high-throughput verification system auditing 100k+ daily calls with sub-millisecond per-call latency.
